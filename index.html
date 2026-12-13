@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ff4fc3">
+<meta name="description" content="Sara Boustany y Christina Vélez — un rincón digital inspirado en el internet de los 2000.">
+<title>♡ Sara + Christina — homepage</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&family=Pacifico&family=Press+Start+2P&display=swap');
+:root{
+ --pink:#ff55c8;--hot:#f725a7;--lime:#d9ff42;--purple:#6e42b5;
+ --blue:#253b91;--ink:#130b29;--pale:#fff0fa;--line:#7d318c;
+}
+*{box-sizing:border-box}
+body{
+ margin:0;color:#24103b;font-family:'Comic Neue',Arial,sans-serif;font-weight:700;
+ background-color:#b9c8ff;
+ background-image:linear-gradient(90deg,rgba(255,255,255,.18) 50%,transparent 50%),linear-gradient(rgba(255,255,255,.13) 50%,transparent 50%);
+ background-size:18px 18px;cursor:default;
+}
+a{color:inherit}
+.page{width:min(1040px,calc(100% - 22px));margin:16px auto 30px;border:4px ridge #f9f1ff;background:#fff7fd;box-shadow:0 0 0 4px #38205d,0 10px 30px #29144b88}
+header{
+ position:relative;overflow:hidden;min-height:148px;padding:18px 22px 14px;
+ background:linear-gradient(110deg,#eaff55 0%,#caff4a 40%,#ffed55 100%);
+ border-bottom:5px ridge #fff;
+}
+header:before{content:"✦　♡　✧　★　♡　✦　✧　♡　★　✦";position:absolute;right:12px;top:8px;color:#ff5abf;font-size:25px;letter-spacing:7px;transform:rotate(-5deg);opacity:.8}
+.logo{font:clamp(27px,6vw,54px)/1 'Press Start 2P',monospace;color:#ff20b2;letter-spacing:-5px;text-shadow:3px 3px #fff,6px 6px #623a9b;position:relative;z-index:1}
+.logo small{font:700 .38em 'Comic Neue',sans-serif;color:#25145d;letter-spacing:0;text-shadow:none}
+.tagline{font:italic 18px 'Pacifico',cursive;color:#57358d;margin:12px 0 0 6px;position:relative;z-index:1}
+.header-sticker{position:absolute;right:25px;bottom:13px;background:#ff54bf;color:white;border:3px outset #fff;padding:8px 12px;transform:rotate(5deg);font-size:12px;box-shadow:3px 3px #623a9b}
+nav{display:flex;flex-wrap:wrap;gap:5px;padding:8px;background:linear-gradient(#b54de0,#6f2ba8);border-bottom:4px ridge #f7d9ff}
+nav a{flex:1 1 auto;text-align:center;padding:8px 10px;background:linear-gradient(#ff7bda,#ff35b6);border:2px outset #ffd9f4;color:#fff;text-decoration:none;text-shadow:1px 1px #8c267b;font-size:12px;letter-spacing:.04em}
+nav a:hover{background:linear-gradient(#eaff55,#b5e72a);color:#32124d;text-shadow:none}
+main{display:grid;grid-template-columns:220px minmax(0,1fr) 190px;gap:12px;padding:13px;background:linear-gradient(90deg,#e5dcff,#fff7fd 20%,#fff7fd 80%,#e5dcff)}
+.box{border:3px ridge #e6a5ed;background:#fff0fa;margin-bottom:12px;box-shadow:2px 2px #7e3d9a}
+.box-title{background:linear-gradient(90deg,#ff61c9,#a63bc2);color:#fff;padding:7px 9px;font-size:13px;text-shadow:1px 1px #73277e;border-bottom:2px solid #fff}
+.box-body{padding:10px;font-size:13px;line-height:1.45}
+.profile-art{height:142px;display:grid;place-items:center;text-align:center;background:radial-gradient(circle,#fff8ff 0 10%,transparent 11%),repeating-linear-gradient(45deg,#ff8cda 0 8px,#d45bc7 8px 16px);color:#fff;font-size:43px;text-shadow:2px 2px #7e318d}
+.profile-art span{display:block;font:12px 'Press Start 2P',monospace;text-shadow:1px 2px #6b287c}
+.status{color:#26852d;font-size:11px}
+h1,h2,h3,p{margin-top:0}
+h1{font:clamp(17px,2.7vw,25px) 'Press Start 2P',monospace;color:#7b2caa;line-height:1.6;text-shadow:2px 2px #ffb7e9}
+h2{font:20px 'Pacifico',cursive;color:#a22a9c;margin-bottom:7px}
+.center-title{background:linear-gradient(90deg,#e9ff54,#c7f45b);padding:8px 10px;border:2px ridge white;color:#3a2164;font-size:14px;margin-bottom:10px}
+.hero-panel{padding:14px;background:linear-gradient(135deg,#fff,#ffe6f7);border:3px ridge #e5a2e8;box-shadow:inset 0 0 22px #f7b9e9}
+.big-names{text-align:center;font:clamp(18px,4vw,31px) 'Pacifico',cursive;color:#e52aaa;line-height:1.55;text-shadow:1px 2px white,2px 3px #6c348f}
+.big-names b{color:#62379a;font-weight:400}
+.marquee{margin:10px 0;background:#24124f;color:#eaff63;padding:7px;font:10px 'Press Start 2P',monospace;overflow:hidden;white-space:nowrap}
+.marquee span{display:inline-block;animation:slide 16s linear infinite}
+@keyframes slide{from{transform:translateX(100%)}to{transform:translateX(-100%)}}
+.webcam{background:#111;color:#9affff;height:165px;display:grid;place-items:center;text-align:center;border:6px ridge #f1cf49;font:11px 'Press Start 2P',monospace}
+.webcam strong{font-size:26px;color:#ff69d1;display:block;margin-bottom:12px}
+.links a{display:block;padding:5px 2px;color:#762a9a;border-bottom:1px dashed #d88bd0;text-decoration:none}
+.links a:hover{color:#e91e9f}
+.friend-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:7px}
+.friend{background:#ffd5f2;border:2px outset white;text-align:center;padding:7px 3px;font-size:11px}
+.friend .avatar{height:43px;display:grid;place-items:center;background:linear-gradient(135deg,#b8d5ff,#ff9cde);font-size:23px;margin-bottom:5px}
+.sticker-row{font-size:22px;letter-spacing:5px;text-align:center;padding:6px;color:#d82ca8}
+.comment{border-bottom:1px dotted #c77dbb;padding:7px 0;font-size:12px}
+.comment b{color:#a12c9c}
+.badge{display:inline-block;background:#21113e;color:#eaff5c;padding:5px 7px;font:8px 'Press Start 2P',monospace;margin:3px 2px}
+footer{background:#29134b;color:#f8d9ff;text-align:center;padding:17px 10px;font-size:11px;line-height:1.8;border-top:5px ridge #ffb5eb}
+footer strong{color:#eaff62}
+@media(max-width:780px){main{grid-template-columns:1fr 1fr}.middle{grid-column:1/-1;grid-row:1}.left{grid-column:1}.right{grid-column:2}}
+@media(max-width:520px){.page{width:calc(100% - 12px);margin:7px auto}header{min-height:135px;padding:16px 12px}.header-sticker{right:10px;bottom:9px;font-size:9px}main{grid-template-columns:1fr;padding:8px}.middle,.left,.right{grid-column:1;grid-row:auto}.friend-grid{grid-template-columns:repeat(4,1fr)}.webcam{height:130px}.tagline{font-size:15px}}
+</style>
+</head>
+<body>
+<div class="page">
+<header>
+ <div class="logo">S+C<small>.com</small></div>
+ <div class="tagline">♡ Pretty Girls Make Better Memories ♡</div>
+ <div class="header-sticker">✧ CLICK FOR LOVE ✧</div>
+</header>
+<nav>
+ <a href="#home">HOMEPAGE</a><a href="#about">ABOUT US</a><a href="#scrapbook">SCRAPBOOK</a><a href="#friends">FRIENDSPACE</a><a href="#留言">留言 / COMMENTS</a>
+</nav>
+<main>
+ <aside class="left">
+  <div class="box">
+   <div class="box-title">♡ profile.exe</div>
+   <div class="profile-art">♡<span>SARA + CHRISTINA</span></div>
+   <div class="box-body">
+    <div class="status">● ONLINE IN EACH OTHER'S HEARTS</div>
+    <p style="margin:8px 0 0">Welcome to our little corner of the internet!</p>
+    <div class="sticker-row">♥ ✦ ♡ ✧</div>
+   </div>
+  </div>
+  <div class="box">
+   <div class="box-title">» quick links</div>
+   <div class="box-body links">
+    <a href="#about">♡ our dedication</a><a href="#scrapbook">✧ digital scrapbook</a><a href="#friends">★ little details</a><a href="#留言">♥ leave a note</a>
+   </div>
+  </div>
+  <div class="box">
+   <div class="box-title">★ mood</div>
+   <div class="box-body">romantic / nostalgic / a little dramatic<br><span class="badge">Y2K FOREVER</span><span class="badge">LOVE ONLINE</span></div>
+  </div>
+ </aside>
+
+ <section class="middle" id="home">
+  <div class="center-title">Cool Webcast Highlights — Welcome to our homepage!</div>
+  <div class="webcam"><div><strong>♡ ♡ ♡</strong>THIS SPACE IS FULL OF LOVE<br><br>NO CAMERAS, JUST DECORATIONS</div></div>
+  <div class="marquee"><span>✦ SARA BOUSTANY ♡ CHRISTINA VÉLEZ ✦ THE CUTEST CORNER ONLINE ✦ EST. IN OUR HEARTS ✦</span></div>
+  <div class="hero-panel" id="about">
+   <h1>LOVE<br>LOADING...</h1>
+   <div class="big-names">Sara Boustany<br><b>♡</b><br>Christina Vélez</div>
+   <p style="text-align:center;margin:12px 0 3px;color:#57336f;font-size:13px">Sara Boustany es la novia de Christina Vélez.</p>
+   <div class="sticker-row">✧･ﾟ: *✧･ﾟ:*　♡　*:･ﾟ✧*:･ﾟ✧</div>
+  </div>
+  <div class="box" style="margin-top:12px" id="scrapbook">
+   <div class="box-title">♡ digital scrapbook / no photos, just vibes</div>
+   <div class="box-body">
+    <div class="friend-grid">
+     <div class="friend"><div class="avatar">♡</div>LOVE</div>
+     <div class="friend"><div class="avatar">✦</div>STARS</div>
+     <div class="friend"><div class="avatar">୨୧</div>RIBBONS</div>
+     <div class="friend"><div class="avatar">☾</div>MOON</div>
+    </div>
+    <p style="text-align:center;margin:12px 0 0;color:#85358f">A tiny digital scrapbook made of glitter, memories &amp; affection.</p>
+   </div>
+  </div>
+ </section>
+
+ <aside class="right">
+  <div class="box">
+   <div class="box-title">♡ love notes</div>
+   <div class="box-body">
+    <h2>For you...</h2>
+    <p>Forever in my digital heart.</p>
+    <div class="sticker-row">♥</div>
+    <p style="font-size:11px">A little page, a big feeling.</p>
+   </div>
+  </div>
+  <div class="box" id="friends">
+   <div class="box-title">✧ favorite things</div>
+   <div class="box-body links">
+    <a>♥ pink glitter</a><a>✦ silver stars</a><a>♡ old internet</a><a>☾ late-night talks</a><a>୨୧ cute details</a>
+   </div>
+  </div>
+  <div class="box">
+   <div class="box-title">★ site stats</div>
+   <div class="box-body">LOVE METER<br><div style="height:13px;background:#e7c4e7;border:2px inset white;margin:7px 0"><div style="width:100%;height:100%;background:linear-gradient(90deg,#ff56bd,#c84be8)"></div></div><strong>∞ / 100</strong><div class="sticker-row">✦ ♡ ✦</div></div>
+  </div>
+ </aside>
+</main>
+<div class="box" id="留言" style="margin:0 13px 13px">
+ <div class="box-title">留言 / comments</div>
+ <div class="box-body">
+  <div class="comment"><b>visitor_001:</b> this page is so 2000s ♡</div>
+  <div class="comment"><b>visitor_002:</b> sending glitter &amp; love ✧</div>
+  <p style="margin:9px 0 0;color:#8b438c;font-size:11px">Decorative sample comments — no messages are collected or sent.</p>
+ </div>
+</div>
+<footer>
+ <strong>♡ SARA BOUSTANY + CHRISTINA VÉLEZ ♡</strong><br>
+ BEST VIEWED WITH A LITTLE GLITTER · MADE WITH LOVE · 2000s INTERNET STYLE<br>
+ <span style="font-size:18px">✦　♡　✧　♥　✧　♡　✦</span>
+</footer>
+</div>
+</body>
+</html>
